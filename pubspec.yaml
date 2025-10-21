@@ -1,4 +1,4 @@
-name: cam_new
+name: CAMERA
 description: "AR Room Measurement App"
 publish_to: 'none'
 version: 1.0.0+1
@@ -14,10 +14,16 @@ dependencies:
   vector_math: ^2.1.4
   cupertino_icons: ^1.0.8
 
+# ✅ Fix outdated permission_handler issue
+dependency_overrides:
+  permission_handler: any
+  permission_handler_android: any
+  permission_handler_platform_interface: any
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^4.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
